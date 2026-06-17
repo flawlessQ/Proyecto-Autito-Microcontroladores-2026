@@ -1,0 +1,5 @@
+../Core/Src/ProtocoloUNER.c:15:6:Protocolo_Init	1
+../Core/Src/ProtocoloUNER.c:31:6:DecodeHdr	19
+../Core/Src/ProtocoloUNER.c:131:6:PutStrOnTX	2
+../Core/Src/ProtocoloUNER.c:140:6:TX_PutByte	1
+../Core/Src/ProtocoloUNER.c:146:6:Protocolo_SendFrame	2

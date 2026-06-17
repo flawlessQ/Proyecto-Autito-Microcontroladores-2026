@@ -1,0 +1,24 @@
+# Claude Code memory (private)
+.claude/
+
+# STM32CubeIDE build output
+STM32/**/Debug/
+STM32/**/Release/
+STM32/**/*.o
+STM32/**/*.d
+STM32/**/*.su
+STM32/**/*.cyclo
+STM32/**/*.elf
+STM32/**/*.bin
+STM32/**/*.map
+STM32/**/*.lst
+
+# Qt build output
+build*/
+*.pro.user
+*.pro.user.*
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini

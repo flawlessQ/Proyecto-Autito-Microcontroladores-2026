@@ -1,0 +1,5 @@
+../Core/Src/ProtocoloUNER.c:15:6:Protocolo_Init	4	static
+../Core/Src/ProtocoloUNER.c:31:6:DecodeHdr	16	static
+../Core/Src/ProtocoloUNER.c:131:6:PutStrOnTX	24	static
+../Core/Src/ProtocoloUNER.c:140:6:TX_PutByte	16	static
+../Core/Src/ProtocoloUNER.c:146:6:Protocolo_SendFrame	24	static

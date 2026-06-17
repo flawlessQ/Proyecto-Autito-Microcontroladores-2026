@@ -1,0 +1,16 @@
+01:20:19 **** Incremental Build of configuration Debug for project SeguidorDeLinea ****
+make -j2 all 
+arm-none-eabi-size  SeguidorDeLinea.elf 
+arm-none-eabi-objcopy  -O ihex SeguidorDeLinea.elf  "SeguidorDeLinea.hex"
+   text	   data	    bss	    dec	    hex	filename
+  42696	    380	   5580	  48656	   be10	SeguidorDeLinea.elf
+Finished building: default.size.stdout
+ 
+arm-none-eabi-objcopy  -O binary SeguidorDeLinea.elf  "SeguidorDeLinea.bin"
+Finished building: SeguidorDeLinea.hex
+ 
+Finished building: SeguidorDeLinea.bin
+ 
+
+01:20:22 Build Finished. 0 errors, 0 warnings. (took 2s.225ms)
+
